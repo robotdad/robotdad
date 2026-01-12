@@ -1,6 +1,6 @@
 # Hi there, I'm Marc 👋
 
-I'm a developer in the **CTO Office at Microsoft**, focused on **LLM explorations** and building the future of AI-assisted development.
+I'm a developer in the **CTO Office at Microsoft**, focused on **LLM explorations** and AI-assisted development tools.
 
 ## 🚀 Current Focus: Amplifier
 
@@ -13,9 +13,8 @@ You can find many of my contributions in the [microsoft/amplifier](https://githu
 ## 🛠️ Technologies & Interests
 
 - **AI & LLMs**: Agentic workflows, modular AI systems
-- **Languages**: Python, C++, C#
-- **Systems**: Linux, Embedded Systems, Dev Containers
-- **Tools**: VS Code, Docker
+- **Languages**: Python
+- **Tools**: VS Code, Dev Containers, Docker
 
 ## 🔗 Connect
 
