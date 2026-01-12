@@ -1,10 +1,10 @@
 # Hi there, I'm Marc 👋
 
-I **Work in the CTO Office at Microsoft**, focused on **LLM explorations** and AI-assisted development tools.
+I **work in the CTO Office at Microsoft**, focused on **LLM explorations**.
 
 ## 🚀 Current Focus: Amplifier
 
-My main activity right now is building **[Amplifier](https://github.com/microsoft/amplifier)**, an AI-powered modular development assistant. 
+My main activity right now is building **[Amplifier](https://github.com/microsoft/amplifier)**.
 
 Amplifier is built on a Linux kernel philosophy: a tiny, stable core with capabilities that plug in as modules. I'm working on the architecture, modules, and the ecosystem of bundles and agents.
 
